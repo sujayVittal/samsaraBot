@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.venv
+env/
+ENV/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data
+rag_index.pkl
+customer_stories.json
+*.pkl
+
+# OS
+.DS_Store

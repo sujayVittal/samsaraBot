@@ -1,0 +1,7 @@
+streamlit
+openai
+beautifulsoup4
+requests
+scikit-learn
+numpy
+lxml
